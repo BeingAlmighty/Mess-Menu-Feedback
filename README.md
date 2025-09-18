@@ -1,12 +1,39 @@
-# React + Vite
+<h1 align="center">Welcome to Mess Menu Feedback 👋</h1>
+<p>
+  <img alt="Version" src="https://img.shields.io/badge/version-0.0.0-blue.svg?cacheSeconds=2592000" />
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> It is a Feedback System where you can share your opinions on the mess food and select your favourate items
 
-Currently, two official plugins are available:
+### ✨ [Demo](https://mess-menu-feedback-5fidg2e60-beingalmightys-projects.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Install
 
-## Expanding the ESLint configuration
+```sh
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Usage
+
+```sh
+npm run dev
+```
+
+## Run tests
+
+```sh
+npm test
+```
+
+## Author
+
+👤 **Manas Kapoor**
+
+* Github: [@AlmightyBeing](https://github.com/AlmightyBeing)
+
+## Show your support
+
+Give a ⭐️ if this project helped you!
+
+***
+_This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
